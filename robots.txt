@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://re3aia.com/sitemap.xml
