@@ -1009,11 +1009,11 @@ var SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZ
                    utm_campaign: st.utm_campaign || '', utm_content: st.utm_content || '',
                    utm_term: st.utm_term || ''};
         var payload = JSON.stringify(row);
-        if(navigator.sendBeacon){
-          navigator.sendBeacon(SB_URL + '?apikey=' + SB_KEY, new Blob([payload], {type:'application/json'}));
-        } else {
+        /* fetch with keepalive, not sendBeacon: a JSON beacon forces a CORS
+           preflight that sendBeacon cannot complete, so the row never lands. */
+        try{
           fetch(SB_URL, {method:'POST', keepalive:true, headers:{'apikey':SB_KEY,'content-type':'application/json'}, body:payload}).catch(function(){});
-        }
+        }catch(e){}
       }catch(e){}
     }
     if(document.readyState === 'complete') send('page_view');
