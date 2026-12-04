@@ -970,5 +970,13 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
 #app .phone-shot img{-webkit-box-reflect:none!important;box-reflect:none!important}
 #app .phone-shot{-webkit-box-reflect:none!important;box-reflect:none!important}
 </style>
+
+<style id="links-contrast">
+/* contact list: secondary line was too dim to read (70% on dark). Raise it so both lines read as one unit. */
+.row .tx>span,.row .tx span{color:rgba(238,250,249,.94)!important;font-weight:500}
+@media (min-width:560px){.row .tx span{font-size:12.5px!important;line-height:1.55}}
+.row .tx b{color:#fff!important}
+@media (hover:hover) and (pointer:fine){.row:hover .tx>span{color:rgba(245,253,252,1)!important}}
+</style>
 </body>
 </html>
