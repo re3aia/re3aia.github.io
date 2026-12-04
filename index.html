@@ -948,5 +948,12 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
 }
 @media (max-width:900px){.foot-icos a{box-shadow:none!important;filter:none!important}}
 </style>
+
+<style id="gpu-fix2">
+/* single-variable test: the phone image was mirrored with -webkit-box-reflect, a gradient-masked
+   copy of a rotated, upscaled (381px source drawn at 300 CSS px) texture. Removed. Nothing else changes. */
+#app .phone-shot img{-webkit-box-reflect:none!important;box-reflect:none!important}
+#app .phone-shot{-webkit-box-reflect:none!important;box-reflect:none!important}
+</style>
 </body>
 </html>
