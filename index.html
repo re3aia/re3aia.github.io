@@ -978,6 +978,8 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
 })();
 
 /* first-party analytics: no cookies, no personal data, never blocks a tap */
+var SB_URL = 'https://ptiqeetwnpulbtanrtin.supabase.co/rest/v1/wa_clicks';
+var SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB0aXFlZXR3bnB1bGJ0YW5ydGluIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2OTU5OTQsImV4cCI6MjExMTI3MTk5NH0.euWS_Lml_t2uUI8iavfUaYN29UxDg09r6bv-da1MqFM';
 (function(){
   try{
     var d = matchMedia('(max-width:640px)').matches ? 'mobile' : (matchMedia('(max-width:1024px)').matches ? 'tablet' : 'desktop');
@@ -1001,10 +1003,17 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
           utm_campaign: st.utm_campaign || '', utm_content: st.utm_content || '',
           utm_term: st.utm_term || '', label: label || ''
         });
-        /* no collector endpoint yet: events are captured and queued in memory,
-           never sent, so the page makes no failing request. Replaced by the
-           Supabase endpoint in the next deploy. */
-        (window.__re3aiaEvents = window.__re3aiaEvents || []).push({body: body, ts: Date.now()});
+        var row = {event: name, label: label || '', page: location.pathname, device: d,
+                   referrer: ref, session_id: st.sid, landing: st.landing || location.pathname,
+                   utm_source: st.utm_source || '', utm_medium: st.utm_medium || '',
+                   utm_campaign: st.utm_campaign || '', utm_content: st.utm_content || '',
+                   utm_term: st.utm_term || ''};
+        var payload = JSON.stringify(row);
+        if(navigator.sendBeacon){
+          navigator.sendBeacon(SB_URL + '?apikey=' + SB_KEY, new Blob([payload], {type:'application/json'}));
+        } else {
+          fetch(SB_URL, {method:'POST', keepalive:true, headers:{'apikey':SB_KEY,'content-type':'application/json'}, body:payload}).catch(function(){});
+        }
       }catch(e){}
     }
     if(document.readyState === 'complete') send('page_view');
