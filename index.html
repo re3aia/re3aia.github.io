@@ -1001,11 +1001,10 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
           utm_campaign: st.utm_campaign || '', utm_content: st.utm_content || '',
           utm_term: st.utm_term || '', label: label || ''
         });
-        if(navigator.sendBeacon){
-          navigator.sendBeacon('/api/track', new Blob([body], {type:'application/json'}));
-        } else {
-          fetch('/api/track', {method:'POST', headers:{'content-type':'application/json'}, body:body, keepalive:true}).catch(function(){});
-        }
+        /* no collector endpoint yet: events are captured and queued in memory,
+           never sent, so the page makes no failing request. Replaced by the
+           Supabase endpoint in the next deploy. */
+        (window.__re3aiaEvents = window.__re3aiaEvents || []).push({body: body, ts: Date.now()});
       }catch(e){}
     }
     if(document.readyState === 'complete') send('page_view');
@@ -1143,5 +1142,6 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
 .row .tx b{color:#fff!important}
 @media (hover:hover) and (pointer:fine){.row:hover .tx>span{color:rgba(245,253,252,1)!important}}
 </style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00bae09a29ff4a52a703777b20136186"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
