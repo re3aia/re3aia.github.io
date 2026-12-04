@@ -1577,5 +1577,23 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
   #app .app-card::before{width:152px!important;height:36px!important;left:24px!important}
 }
 </style>
+
+<style id="gpu-fix">
+/* Android GPU corruption fix: the pool ellipse was a pseudo-element with stacked radial
+   gradients + mask-image, composited under a rotated phone image. It is now a single static
+   PNG with alpha. No gradients, no mask, no filter, no blend on that element. */
+#app .app-card::before{
+  -webkit-mask-image:none!important;mask-image:none!important;
+  background:url(assets/pool.png) center center/100% 100% no-repeat!important;
+  border-radius:0!important;filter:none!important;-webkit-filter:none!important;
+  box-shadow:none!important;mix-blend-mode:normal!important;opacity:1!important}
+/* page-wide: flatten the other compositing triggers that can produce the same artifacts */
+*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+*{will-change:auto!important}
+.hdr{background:#032223!important}
+.logo-block img{filter:none!important;-webkit-filter:none!important}
+#app .store:hover .si{filter:none!important}
+.hero-photo img,.svc-card,.cta-card,.step,.app-card,#app .app-card{filter:none!important}
+</style>
 </body>
 </html>
