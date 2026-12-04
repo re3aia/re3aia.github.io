@@ -350,6 +350,129 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
 .copy{color:rgba(232,246,245,.7)}
 .foot-icos a{background:rgba(255,255,255,.08);border:1px solid rgba(0,226,226,.22)}
 </style>
+<style id="contact-ref">
+.contact-sec{
+  --cs-bg:#053740;--cs-card:linear-gradient(180deg,rgba(8,126,128,.62) 0%,rgba(5,84,86,.62) 58%,rgba(4,64,66,.6) 100%);
+  --cs-line:rgba(104,236,231,.42);--cs-line-hi:rgba(186,255,251,.62);
+  --cs-h:138px;--cs-r:26px;--cs-gap:22px;--cs-pad:34px;--cs-tile:96px;
+  --cs-t1:33px;--cs-t2:21px;--cs-ghost:118px;
+  position:relative;overflow:hidden;background:var(--cs-bg);
+  padding:52px 0 64px;isolation:isolate}
+.contact-sec .cs-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.contact-sec .cs-deco span{position:absolute;display:block}
+.contact-sec .cs-d1{left:-24%;top:-42%;width:64%;height:74%;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(0,150,150,.42),rgba(0,150,150,0) 68%)}
+.contact-sec .cs-d3{left:-13%;top:-34%;width:36%;height:44%;border-radius:50%;
+  border:11px solid rgba(232,86,64,.5)}
+.contact-sec .cs-d2{right:-31vw;bottom:-56vw;width:80vw;height:80vw;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#0A4A4E 0 57%,#12BFB6 57% 61%,#E4553F 61% 67%,rgba(228,85,63,0) 67%)}
+.contact-sec .cs-photo{position:absolute;right:0;top:0;width:38%;height:36%;object-fit:cover;object-position:50% 30%;
+  opacity:.22;z-index:0;
+  -webkit-mask-image:linear-gradient(to left,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 42%,rgba(0,0,0,0) 78%);
+  mask-image:linear-gradient(to left,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 42%,rgba(0,0,0,0) 78%)}
+.contact-sec .cs-in{position:relative;z-index:1;width:100%;max-width:1064px;margin:0 auto;padding:0 20px}
+.contact-sec .cs-head{text-align:center;margin:0 0 34px}
+.contact-sec .logo-block{display:flex;justify-content:center;margin:0 0 14px}
+.contact-sec .logo-block img{width:172px;height:auto;display:block}
+.contact-sec .cs-tag{margin:0 0 8px;color:#fff;font-weight:800;font-size:22px;line-height:1.5}
+.contact-sec .cs-swoosh{display:block;width:238px;height:20px;margin:0 auto 12px}
+.contact-sec .cs-swoosh svg{display:block;width:100%;height:100%}
+.contact-sec .cs-h2{display:flex;align-items:center;justify-content:center;gap:18px;margin:0;
+  color:#fff;font-family:'CairoX','Cairo',system-ui,sans-serif;font-weight:800;
+  font-size:clamp(26px,3.4vw,50px);line-height:1.35;letter-spacing:0}
+.contact-sec .cs-dash{display:block;width:clamp(34px,4vw,58px);height:6px;border-radius:6px;
+  background:linear-gradient(90deg,#E8563F,#FF7A5E);flex:0 0 auto}
+.contact-sec .cs-list{display:flex;flex-direction:column;gap:var(--cs-gap);margin:0}
+.contact-sec .cs-row{
+  position:relative;display:flex;align-items:center;direction:rtl;
+  min-height:var(--cs-h);padding:10px var(--cs-pad);border-radius:var(--cs-r);
+  background:var(--cs-card);border:1.4px solid var(--cs-line);border-top-color:var(--cs-line-hi);
+  text-decoration:none;color:#fff;overflow:hidden;
+  transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.contact-sec .cs-row:active{transform:scale(.994)}
+@media (hover:hover) and (pointer:fine){.contact-sec .cs-row:hover{border-color:rgba(150,255,250,.72);background:linear-gradient(180deg,rgba(10,150,152,.7) 0%,rgba(6,96,98,.66) 58%,rgba(5,74,76,.62) 100%)}}
+.contact-sec .cs-tel{background:linear-gradient(120deg,rgba(196,64,52,.5) 0%,rgba(120,44,40,.32) 26%,rgba(6,84,86,.6) 58%,rgba(4,64,66,.6) 100%)}
+.contact-sec .cs-ico{flex:0 0 auto;width:var(--cs-tile);height:var(--cs-tile);border-radius:22px;
+  display:grid;place-items:center;line-height:0}
+.contact-sec .cs-ico svg{width:56%;height:56%}
+.contact-sec .cs-ico-wa{background:linear-gradient(155deg,#2ED573 0%,#12A44C 62%,#0A8C3F 100%)}
+.contact-sec .cs-ico-tel{background:linear-gradient(155deg,#F87C6C 0%,#D8433A 62%,#BC3129 100%)}
+.contact-sec .cs-ico-play{background:linear-gradient(155deg,#0C6569 0%,#074549 62%,#053A3E 100%)}
+.contact-sec .cs-ico-app{background:linear-gradient(155deg,#1B7E8C 0%,#0A4C58 62%,#073C46 100%)}
+.contact-sec .cs-ico-web{background:linear-gradient(155deg,#0E6468 0%,#074246 62%,#06383C 100%)}
+.contact-sec .cs-ico-fb{background:linear-gradient(155deg,#39A7EE 0%,#1668CF 62%,#0E55B4 100%)}
+.contact-sec .cs-vr{flex:0 0 auto;width:1.2px;height:60px;margin:0 26px;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(226,250,250,.62),rgba(255,255,255,0))}
+.contact-sec .cs-tx{flex:1 1 auto;min-width:0;text-align:right}
+.contact-sec .cs-tx b{display:block;font-weight:800;font-size:var(--cs-t1);line-height:1.4;color:#fff}
+.contact-sec .cs-tx>span{display:block;margin-top:4px;font-size:var(--cs-t2);line-height:1.5;color:rgba(216,246,245,.74);font-weight:500}
+.contact-sec .cs-tx .ltr{display:inline-block;unicode-bidi:isolate}
+.contact-sec .cs-tx .cs-pill{display:inline-flex;width:auto;align-items:center;gap:10px;margin-top:8px;
+  padding:9px 22px;border-radius:999px;background:linear-gradient(180deg,#F4614F 0%,#C93B32 100%);
+  color:#fff;font-weight:800;font-size:26px;line-height:1.2}
+.contact-sec .cs-pill svg{width:22px;height:22px;flex:0 0 auto}
+.contact-sec .cs-ghost{flex:0 0 auto;display:grid;place-items:center;width:var(--cs-ghost);color:rgba(126,238,232,.24);margin:0 26px}
+.contact-sec .cs-ghost svg{width:100%;height:auto}
+.contact-sec .cs-arrow{flex:0 0 auto;display:grid;place-items:center;width:26px;color:#EAF9F8;opacity:.9}
+.contact-sec .cs-arrow svg{width:26px;height:26px}
+.contact-sec .copy{margin:34px 0 0;text-align:center;color:rgba(206,238,238,.55);font-size:12px}
+.contact-sec .copy b{font-weight:800;color:rgba(226,250,250,.72);margin-inline-end:6px}
+@media (max-width:1023.98px){.contact-sec{--cs-h:96px;--cs-r:20px;--cs-gap:14px;--cs-pad:18px;--cs-tile:62px;--cs-t1:22px;--cs-t2:14px;--cs-ghost:70px;
+    padding:38px 0 46px}
+.contact-sec .cs-ico{border-radius:16px}
+.contact-sec .cs-ico svg{width:58%;height:58%}
+.contact-sec .cs-vr{height:44px;margin:0 14px}
+.contact-sec .cs-ghost{margin:0 12px}
+.contact-sec .cs-arrow{width:18px}
+.contact-sec .cs-arrow svg{width:18px;height:18px}
+.contact-sec .cs-pill{font-size:18px;padding:7px 16px;gap:8px}
+.contact-sec .cs-pill svg{width:16px;height:16px}
+.contact-sec .logo-block img{width:104px}
+.contact-sec .cs-tag{font-size:16px}
+.contact-sec .cs-swoosh{width:190px;height:16px}
+.contact-sec .cs-head{margin-bottom:26px}}
+@media (max-width:599.98px){.contact-sec{--cs-h:auto;--cs-r:16px;--cs-gap:11px;--cs-pad:14px;--cs-tile:52px;--cs-t1:17px;--cs-t2:12px;
+    padding:30px 0 36px}
+.contact-sec .cs-in{padding:0 14px}
+.contact-sec .cs-row{padding:12px 14px;gap:10px}
+.contact-sec .cs-ghost{display:none}
+.contact-sec .cs-vr{height:38px;margin:0 10px}
+.contact-sec .cs-arrow{width:16px}
+.contact-sec .cs-arrow svg{width:16px;height:16px}
+.contact-sec .cs-tx>span{margin-top:2px}
+.contact-sec .cs-pill{font-size:16px;padding:6px 14px;margin-top:6px}
+.contact-sec .cs-h2{gap:10px}
+.contact-sec .cs-dash{width:26px;height:5px}
+.contact-sec .cs-tag{font-size:14px}
+.contact-sec .cs-swoosh{width:150px;height:14px;margin-bottom:8px}
+.contact-sec .logo-block img{width:86px}
+.contact-sec .cs-head{margin-bottom:20px}
+.contact-sec .copy{margin-top:24px;font-size:11px}
+.contact-sec .cs-photo{display:none}}
+.contact-sec .cs-h2::before,.contact-sec .cs-h2::after{display:none!important;content:none!important;background:none!important;width:0!important;height:0!important}
+.contact-sec .cs-tel{background:linear-gradient(120deg,rgba(196,64,52,.42) 0%,rgba(140,52,46,.22) 22%,rgba(6,84,86,.6) 52%,rgba(4,64,66,.6) 100%)}
+.contact-sec .cs-ico{width:var(--cs-tile)!important;height:var(--cs-tile)!important;
+  border-radius:26px!important;background-image:none!important;border:0!important;box-shadow:none!important}
+.contact-sec .cs-ico svg{width:54%!important;height:54%!important;display:block}
+.contact-sec .cs-ico-wa{background:#0AA94A!important}
+.contact-sec .cs-ico-tel{background:#D6433A!important}
+.contact-sec .cs-ico-play{background:#101418!important}
+.contact-sec .cs-ico-app{background:#101418!important}
+.contact-sec .cs-ico-web{background:#0B6A6E!important}
+.contact-sec .cs-ico-web svg{stroke:#fff!important}
+.contact-sec .cs-ico-fb{background:#1877F2!important}
+.contact-sec .cs-d2{right:-34vw!important;bottom:-64vw!important}
+@media (max-width:1023.98px){.contact-sec{--cs-tile:68px}
+.contact-sec .cs-ico{border-radius:19px!important}
+.contact-sec .cs-ico svg{width:56%!important;height:56%!important}}
+@media (max-width:599.98px){.contact-sec{--cs-tile:58px}
+.contact-sec .cs-ico{border-radius:16px!important}
+.contact-sec .cs-ico svg{width:56%!important;height:56%!important}}
+.contact-sec .cs-pill{white-space:nowrap!important;max-width:100%!important;align-self:flex-start}
+@media (max-width:599.98px){.contact-sec .cs-pill{font-size:14px!important;padding:5px 12px!important;gap:6px!important;margin-top:5px!important}
+.contact-sec .cs-pill svg{width:13px!important;height:13px!important}}
+@media (min-width:1024px){.contact-sec .cs-h2{white-space:nowrap!important}
+.contact-sec .cs-h2{font-size:clamp(34px,3.4vw,50px)!important}}
+</style>
 </head>
 <body>
 <header class="hdr">
@@ -710,60 +833,71 @@ body{background:radial-gradient(120% 60% at 50% 0%,#06494B 0%,rgba(6,73,75,0) 55
   </section>
 
   <!-- 7. Links -->
-  <section class="links-sec" id="links" aria-label="كل ما يخص رعاية">
-    <div class="links-wave" aria-hidden="true"><svg viewBox="0 0 460 56" preserveAspectRatio="none"><path d="M0 0h460v10c-58 26-104 34-160 26-58-8-104-26-160-22-46 3-92 18-140 34V0Z" fill="#FCFEFE"/></svg></div>
-    <div class="lw">
-      <h2>كل ما يخص رعاية في مكان واحد</h2>
-      <div class="links rv">
-        <a class="row row-wa" data-ev="wa_click" data-label="links" href="https://wa.me/201201444494?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="#1FA855" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.17 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.67-1.25-1.5-1.4-1.75-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14 0-.31-.02-.48-.02-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
-          <span class="tx"><b>تواصل معنا عبر واتساب</b><span>لحجز الخدمة أو الاستفسار</span></span>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
-        </a>
-        <a class="tel-pill tel-v3" data-ev="phone_call_click" data-label="links" href="tel:+2035916323">
-          <span class="tp-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.7 3.6c.5 0 .9.3 1.1.8l1.1 2.6c.2.5.1 1-.3 1.3l-1 1c.9 1.8 2.3 3.2 4.1 4.1l1-1c.3-.4.8-.5 1.3-.3l2.6 1.1c.5.2.8.6.8 1.1v2.2c0 .9-.8 1.6-1.7 1.5-7-.7-12.5-6.2-13.2-13.2-.1-.9.6-1.7 1.5-1.7h2.7Z"/><path d="M15.2 3.6a5.2 5.2 0 0 1 5.2 5.2M15.6 7.1a1.8 1.8 0 0 1 1.8 1.8"/></svg></span>
-          <span class="tp-tx"><b>اتصل بنا على الخط الأرضي</b><span class="ltr">+20 3 591 6323</span></span>
-        </a>
-        <a class="row" data-ev="play_click" data-label="links" href="https://play.google.com/store/apps/details?id=com.fassladev.re3aiaApp&amp;hl=ar" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3.61 2.4c-.3.32-.47.8-.47 1.42v16.36c0 .62.17 1.1.47 1.42l.08.07 9.17-9.17v-.2L3.69 2.33l-.08.07Z" fill="#00C3FF"/>
-            <path d="M16.12 15.62 13.06 12.5v-.2l3.06-3.12.07.04 3.63 2.06c1.04.59 1.04 1.55 0 2.14l-3.63 2.06-.07.04Z" fill="#FFCE00"/>
-            <path d="M16.19 15.58 13.06 12.4 3.61 21.6c.34.37.9.41 1.55.04l11.03-6.06Z" fill="#FF3A44"/>
-            <path d="M16.19 8.42 5.16 2.36c-.65-.37-1.21-.33-1.55.04l9.45 9.2 3.13-3.18Z" fill="#00E676"/>
-          </svg></span>
-          <span class="tx"><b>تحميل التطبيق</b><span>على <span class="ltr">Google Play</span></span></span>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
-        </a>
-        <a class="row" data-ev="appstore_click" data-label="links" href="https://apps.apple.com/eg/app/re3iaa/id6768598315" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="#111" aria-hidden="true"><path d="M16.4 12.7c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM14.5 6.4c.5-.7.9-1.6.8-2.5-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.8 2.5.9.1 1.8-.5 2.4-1.2Z"/></svg></span>
-          <span class="tx"><b>تحميل التطبيق</b><span>على <span class="ltr">App Store</span></span></span>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
-        </a>
-        <a class="row" data-ev="site_click" data-label="links" href="https://re3aia.com" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EAF7F6" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17M12 3.4c2.5 2.3 3.8 5.3 3.8 8.6s-1.3 6.3-3.8 8.6c-2.5-2.3-3.8-5.3-3.8-8.6S9.5 5.7 12 3.4Z"/></svg></span>
-          <span class="tx"><b>الموقع الرسمي</b><span class="ltr">re3aia.com</span></span>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
-        </a>
-        <a class="row" data-ev="fb_click" data-label="links" href="https://www.facebook.com/Re3aia1" target="_blank" rel="noopener">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" fill="#1877F2"/>
-            <path d="M15.4 12.7h-2.2v8.1h-3.1v-8.1H8.6v-2.9h1.5V8.1c0-1.9 1.1-3.4 3.4-3.4h2.2v2.8h-1.5c-.6 0-.9.3-.9.9v1.4h2.4l-.3 2.9Z" fill="#fff"/>
-          </svg></span>
-          <span class="tx"><b>صفحتنا على فيسبوك</b><span>تابع أحدث الأخبار والعروض</span></span>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
-        </a>
+  <section class="links-sec contact-sec" id="links" aria-label="كل ما يخص رعاية">
+    <div class="cs-deco" aria-hidden="true">
+      <span class="cs-d1"></span>
+      <span class="cs-d2"></span>
+      <span class="cs-d3"></span>
+      <img class="cs-photo" src="assets/photo-cta.webp" alt="" width="746" height="752" loading="lazy" decoding="async">
+    </div>
+    <div class="cs-in">
+      <div class="cs-head">
+        <div class="logo-block"><img src="assets/logo-inline-3.webp" decoding="async" alt="رعاية متكاملة بأعلى معايير ألمانية" width="360" height="360"></div>
+        <p class="cs-tag">رعاية متكاملة بأعلى معايير ألمانية</p>
+        <span class="cs-swoosh" aria-hidden="true"><svg viewBox="0 0 300 26" preserveAspectRatio="none"><path d="M4 20C70 6 150 2 296 14" fill="none" stroke="url(#csg)" stroke-width="9" stroke-linecap="round"/><defs><linearGradient id="csg" x1="0" x2="1"><stop offset="0" stop-color="#F0563F" stop-opacity="0"/><stop offset=".35" stop-color="#F0563F"/><stop offset=".75" stop-color="#FF7A5E"/><stop offset="1" stop-color="#FF7A5E" stop-opacity="0"/></linearGradient></defs></svg></span>
+        <h2 class="cs-h2"><i class="cs-dash" aria-hidden="true"></i>كل ما يخص رعاية في مكان واحد<i class="cs-dash" aria-hidden="true"></i></h2>
       </div>
 
-      <div class="logo-block rv">
-        <img src="assets/logo-inline-3.webp" decoding="async" alt="رعاية متكاملة بأعلى معايير ألمانية" width="206" height="206">
-      </div>
+      <div class="links cs-list">
+        <a class="cs-row cs-wa" data-ev="wa_click" data-label="links" href="https://wa.me/201201444494?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9" target="_blank" rel="noopener">
+          <span class="cs-ico cs-ico-wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.17 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.25-.75-.67-1.25-1.5-1.4-1.75-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14 0-.31-.02-.48-.02-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>تواصل معنا عبر واتساب</b><span>لحجز الخدمة أو الاستفسار فورًا</span></span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M26 8h24a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H38l-9 8v-8h-3a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6Z"/><path d="M20 24H12a6 6 0 0 0-6 6v10a6 6 0 0 0 6 6h1v7l8-7h6"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
 
-      <div class="foot-icos">
-        <a data-ev="fb_click" data-label="footer" href="https://www.facebook.com/Re3aia1" target="_blank" rel="noopener" aria-label="فيسبوك"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path fill="#fff" d="M15.2 12.6h-2.1v7.2h-3v-7.2H8.5V10h1.6V8.4c0-1.9 1.1-3 2.9-3h1.9v2.6h-1.4c-.6 0-.8.3-.8.9V10h2.2l-.3 2.6Z"/></svg></a>
-        <a data-ev="site_click" data-label="footer" href="https://re3aia.com" target="_blank" rel="noopener" aria-label="الموقع الرسمي"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17M12 3.4c2.5 2.3 3.8 5.3 3.8 8.6s-1.3 6.3-3.8 8.6c-2.5-2.3-3.8-5.3-3.8-8.6S9.5 5.7 12 3.4Z"/></svg></a>
-        <a data-ev="appstore_click" data-label="footer" href="https://apps.apple.com/eg/app/re3iaa/id6768598315" target="_blank" rel="noopener" aria-label="App Store"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.4 12.7c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM14.5 6.4c.5-.7.9-1.6.8-2.5-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.8 2.5.9.1 1.8-.5 2.4-1.2Z"/></svg></a>
-        <a data-ev="play_click" data-label="footer" href="https://play.google.com/store/apps/details?id=com.fassladev.re3aiaApp&amp;hl=ar" target="_blank" rel="noopener" aria-label="Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D2FF" d="M3.7 2.4a1.6 1.6 0 0 0-.7 1.4v16.4c0 .6.3 1.1.7 1.4L13.8 12 3.7 2.4Z"/><path fill="#FFCE00" d="m17.3 8.5-3.5 3.5 3.5 3.5 4-2.3c.9-.5.9-1.9 0-2.4l-4-2.3Z"/><path fill="#00E676" d="M17.3 8.5 13.8 12 3.7 2.4c.4-.2.9-.2 1.3 0l12.3 6.1Z"/><path fill="#FF3D00" d="M17.3 15.5 3.7 21.6c.4.3.9.3 1.3 0l12.3-6.1Z"/></svg></a>
-        
+        <a class="cs-row cs-tel" data-ev="phone_call_click" data-label="links" href="tel:+2035916323">
+          <span class="cs-ico cs-ico-tel"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.7 3.6c.5 0 .9.3 1.1.8l1.1 2.6c.2.5.1 1-.3 1.3l-1 1c.9 1.8 2.3 3.2 4.1 4.1l1-1c.3-.4.8-.5 1.3-.3l2.6 1.1c.5.2.8.6.8 1.1v2.2c0 .9-.8 1.6-1.7 1.5-7-.7-12.5-6.2-13.2-13.2-.1-.9.6-1.7 1.5-1.7h2.7Z"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>اتصل بنا على الخط الأرضي</b>
+            <span class="cs-pill"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.7 3.6c.5 0 .9.3 1.1.8l1.1 2.6c.2.5.1 1-.3 1.3l-1 1c.9 1.8 2.3 3.2 4.1 4.1l1-1c.3-.4.8-.5 1.3-.3l2.6 1.1c.5.2.8.6.8 1.1v2.2c0 .9-.8 1.6-1.7 1.5-7-.7-12.5-6.2-13.2-13.2-.1-.9.6-1.7 1.5-1.7h2.7Z"/></svg><span class="ltr">+20 3 591 6323</span></span>
+          </span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M22 10c1.4 0 2.6.9 3 2.2l2.4 7c.4 1.2.1 2.5-.8 3.4l-3 3c3 6 7.8 10.8 13.8 13.8l3-3c.9-.9 2.2-1.2 3.4-.8l7 2.4c1.3.4 2.2 1.6 2.2 3v6c0 2.4-2.1 4.3-4.5 4-19-2.1-34-17.1-36.1-36.1-.3-2.4 1.6-4.5 4-4.5h5.6Z"/><path d="M40 12a14 14 0 0 1 12 12M41 22a5 5 0 0 1 4 4"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
+
+        <a class="cs-row" data-ev="play_click" data-label="links" href="https://play.google.com/store/apps/details?id=com.fassladev.re3aiaApp&amp;hl=ar" target="_blank" rel="noopener">
+          <span class="cs-ico cs-ico-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 2.4c-.3.32-.47.8-.47 1.42v16.36c0 .62.17 1.1.47 1.42l.08.07 9.17-9.17v-.2L3.69 2.33l-.08.07Z" fill="#00C3FF"/><path d="M16.12 15.62 13.06 12.5v-.2l3.06-3.12.07.04 3.63 2.06c1.04.59 1.04 1.55 0 2.14l-3.63 2.06-.07.04Z" fill="#FFCE00"/><path d="M16.19 15.58 13.06 12.4 3.61 21.6c.34.37.9.41 1.55.04l11.03-6.06Z" fill="#FF3A44"/><path d="M16.19 8.42 5.16 2.36c-.65-.37-1.21-.33-1.55.04l9.45 9.2 3.13-3.18Z" fill="#00E676"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>تحميل التطبيق</b><span>على <span class="ltr">Google Play</span></span></span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="28" height="52" rx="5"/><path d="M32 20v14M26 28l6 6 6-6"/><path d="M28 52h8"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
+
+        <a class="cs-row" data-ev="appstore_click" data-label="links" href="https://apps.apple.com/eg/app/re3iaa/id6768598315" target="_blank" rel="noopener">
+          <span class="cs-ico cs-ico-app"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.4 12.7c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM14.5 6.4c.5-.7.9-1.6.8-2.5-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.8 2.5.9.1 1.8-.5 2.4-1.2Z"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>تحميل التطبيق</b><span>على <span class="ltr">App Store</span></span></span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="28" height="52" rx="5"/><path d="M32 20v14M26 28l6 6 6-6"/><path d="M28 52h8"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
+
+        <a class="cs-row" data-ev="site_click" data-label="links" href="https://re3aia.com" target="_blank" rel="noopener">
+          <span class="cs-ico cs-ico-web"><svg viewBox="0 0 24 24" fill="none" stroke="#7CF0EA" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17M12 3.4c2.5 2.3 3.8 5.3 3.8 8.6s-1.3 6.3-3.8 8.6c-2.5-2.3-3.8-5.3-3.8-8.6S9.5 5.7 12 3.4Z"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>الموقع الرسمي</b><span class="ltr">re3aia.com</span></span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="48" height="32" rx="4"/><path d="M4 52h56"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
+
+        <a class="cs-row" data-ev="fb_click" data-label="links" href="https://www.facebook.com/Re3aia1" target="_blank" rel="noopener">
+          <span class="cs-ico cs-ico-fb"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M15.4 12.7h-2.2v8.1h-3.1v-8.1H8.6v-2.9h1.5V8.1c0-1.9 1.1-3.4 3.4-3.4h2.2v2.8h-1.5c-.6 0-.9.3-.9.9v1.4h2.4l-.3 2.9Z"/></svg></span>
+          <span class="cs-vr" aria-hidden="true"></span>
+          <span class="cs-tx"><b>صفحتنا على فيسبوك</b><span>تابع أحدث الأخبار والعروض</span></span>
+          <span class="cs-ghost" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26v10l6 2V24l-6 2Z"/><path d="M16 24l26-10v34L16 38"/><path d="M42 20a10 10 0 0 1 0 22"/><path d="M22 39l3 12h7l-2-11"/></svg></span>
+          <span class="cs-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+        </a>
       </div>
 
       <p class="copy"><b>© 2026 <span class="ltr">Re3aia</span> | رعاية</b>جميع الحقوق محفوظة.</p>
